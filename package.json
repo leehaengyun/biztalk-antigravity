@@ -1,0 +1,14 @@
+{
+  "name": "aether-ai-landing",
+  "version": "1.0.0",
+  "description": "Premium landing page for AetherAI",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000",
+    "dev": "npx http-server -p 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

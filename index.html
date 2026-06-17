@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AetherAI - The modern, command-driven AI productivity assistant designed to streamline workflows, eliminate context-switching, and automate your daily schedule.">
+  <title>AetherAI | Command-Line Productivity Assistant</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Glow FX -->
+  <div class="bg-glow-container" aria-hidden="true">
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="main-nav">
+    <div class="container">
+      <a href="#" class="logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <span>AetherAI</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features" id="link-features">Features</a></li>
+        <li><a href="#demo" id="link-demo">Interactive Demo</a></li>
+        <li><a href="#pricing" id="link-pricing">Pricing</a></li>
+        <li><a href="#waitlist" id="link-waitlist">Waitlist</a></li>
+      </ul>
+      <a href="#waitlist" class="btn btn-secondary" id="nav-cta" style="padding: 10px 20px; font-size: 0.9rem;">Get Access</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero-section">
+    <div class="container">
+      <div class="hero-tagline" id="tagline-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+        <span>Next-Generation Developer Workspace</span>
+      </div>
+      <h1>Unlock Peak Focus with <span class="text-gradient">Command-Driven AI</span></h1>
+      <p>AetherAI is a fast, terminal-first personal productivity engine. Automate schedules, orchestrate daily workflows, and clear bottlenecks—all from a single prompt.</p>
+      
+      <div class="hero-actions">
+        <a href="#waitlist" class="btn btn-primary" id="hero-btn-primary">
+          <span>Join the Beta</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#demo" class="btn btn-secondary" id="hero-btn-secondary">Watch Demo</a>
+      </div>
+
+      <!-- Interactive Console Showcase -->
+      <div class="demo-window glass" id="demo">
+        <div class="demo-header">
+          <div class="demo-dots">
+            <span class="demo-dot red"></span>
+            <span class="demo-dot yellow"></span>
+            <span class="demo-dot green"></span>
+          </div>
+          <div class="demo-title">aether-bash-session</div>
+          <div style="width: 52px;"></div> <!-- Spacer -->
+        </div>
+        <div class="demo-body">
+          <div class="demo-console">
+            <div class="console-line">
+              <span class="console-prompt">$</span>
+              <span class="console-input" id="console-input"></span>
+            </div>
+            <pre class="console-output" id="console-output"></pre>
+          </div>
+          <div class="demo-controls">
+            <button class="demo-btn active" data-action="automate" id="demo-btn-automate">Automate</button>
+            <button class="demo-btn" data-action="analyze" id="demo-btn-analyze">Analyze</button>
+            <button class="demo-btn" data-action="summarize" id="demo-btn-summarize">Summarize</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Engineered for High-Velocity Execution</h2>
+        <p>Traditional dashboards clutter your screen. AetherAI acts directly through command integrations to save your bandwidth.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card glass" id="feature-1">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+          </div>
+          <h3>Command Orchestration</h3>
+          <p>Compose multi-app workflows. Sync tasks, schedule calendar events, and dispatch Slack messages sequentially in a single terminal line.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card glass" id="feature-2">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3>Focus Preservation</h3>
+          <p>Aether runs background scheduling diagnostics. If meeting times conflict with your active development focus, it automatically coordinates optimal re-schedules.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card glass" id="feature-3">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3>Context Metrics</h3>
+          <p>Gain insights without active tracking. Integrates with git activity logs and active applications to map out weekly distraction trends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Simple, Flexible Pricing</h2>
+        <p>No hidden variables. Scale up your developer environment as your scope increases.</p>
+      </div>
+
+      <div class="pricing-toggle-container">
+        <span class="pricing-toggle-label active" id="billing-monthly">Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billing-toggle" aria-label="Toggle annual billing">
+          <span class="slider"></span>
+        </label>
+        <span class="pricing-toggle-label" id="billing-yearly">Yearly (Save 30%)</span>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Card 1: Starter -->
+        <div class="pricing-card glass" id="pricing-starter">
+          <div class="pricing-header">
+            <h3>Starter</h3>
+            <p>Perfect for individual engineers.</p>
+            <div class="price-container">
+              <span class="price" id="price-starter">$29</span>
+              <span class="billing-period" id="period-starter">/mo</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Up to 10 daily orchestrations</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Basic calendar & task integrations</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Local storage & diagnostics</span>
+            </li>
+          </ul>
+          <a href="#waitlist" class="btn btn-secondary" id="btn-select-starter">Get Started</a>
+        </div>
+
+        <!-- Card 2: Professional -->
+        <div class="pricing-card glass premium" id="pricing-pro">
+          <div class="pricing-header">
+            <h3>Professional</h3>
+            <p>For power users and tech leads.</p>
+            <div class="price-container">
+              <span class="price" id="price-pro">$69</span>
+              <span class="billing-period" id="period-pro">/mo</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Unlimited orchestrations</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Advanced AI custom contexts</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Multi-device real-time sync</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Priority API access & webhook triggers</span>
+            </li>
+          </ul>
+          <a href="#waitlist" class="btn btn-primary" id="btn-select-pro">Upgrade to Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist Section -->
+  <section class="waitlist-section" id="waitlist">
+    <div class="container">
+      <div class="waitlist-card glass">
+        <h2>Secure Early Access</h2>
+        <p>AetherAI is currently in private preview. Register below to join our next wave of developers.</p>
+        
+        <form class="waitlist-form" id="waitlist-form">
+          <div class="input-group">
+            <input type="email" class="waitlist-input" placeholder="Enter your email address" required aria-label="Email Address" id="waitlist-email">
+            <button type="submit" class="btn btn-primary" id="waitlist-submit">
+              <span>Submit Application</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+          <div class="form-message" id="form-message" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="logo" id="footer-logo">
+          <div class="logo-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <span>AetherAI</span>
+        </a>
+        <div class="copyright" id="footer-copyright">
+          &copy; 2026 AetherAI, Inc. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
